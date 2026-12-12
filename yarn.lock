@@ -5524,6 +5524,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"globals@npm:17.15.0":
+  version: 17.15.0
+  resolution: "globals@npm:17.15.0"
+  checksum: 10c0/c1999d652518ee87f669ca409cfa136be56eba954a5a88be76c4612bd6aa482746c50a67389904da05e20ca00fe432233989c91fb7724fff3ac26ba4e06eb20e
+  languageName: node
+  linkType: hard
+
 "globals@npm:^14.0.0":
   version: 14.0.0
   resolution: "globals@npm:14.0.0"
@@ -6425,7 +6432,7 @@ __metadata:
     eslint-plugin-oxlint: "npm:1.96.0"
     eslint-plugin-react: "npm:7.37.5"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    globals: "npm:17.14.0"
+    globals: "npm:17.15.0"
     i18next: "npm:27.2.10"
     jsdom: "npm:31.0.1"
     oxlint: "npm:1.96.0"
