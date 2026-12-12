@@ -1,3 +1,27 @@
+## [1.2.29](https://github.com/lenaimdahl/justincase/compare/v1.2.28...v1.2.29) (2026-12-12)
+
+### Bug Fixes
+
+* **deps:** bump i18next from 27.2.10 to 27.2.11 ([#497](https://github.com/lenaimdahl/justincase/issues/497)) [ci skip] ([f1e135b](https://github.com/lenaimdahl/justincase/commit/f1e135b976798f86d85e5ea803cc7ddc8176962f))
+* **deps:** bump mongoose from 9.13.1 to 9.13.2 ([#495](https://github.com/lenaimdahl/justincase/issues/495)) [ci skip] ([029fb2b](https://github.com/lenaimdahl/justincase/commit/029fb2b5bce7cce1fd053343850694826d1a7819))
+* **deps:** bump nginx from 1.31.10-alpine-slim to 1.31.11-alpine-slim ([#492](https://github.com/lenaimdahl/justincase/issues/492)) [ci skip] ([f22cb75](https://github.com/lenaimdahl/justincase/commit/f22cb75d8640f24b2a3821db44d51edfeab0945f))
+* **deps:** bump node from 26.14.0-alpine to 26.15.0-alpine ([#491](https://github.com/lenaimdahl/justincase/issues/491)) ([3760cec](https://github.com/lenaimdahl/justincase/commit/3760cec7139a5b7510b27f2bd07bb4d9adba17a5))
+
+### Continuous Integration
+
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#493](https://github.com/lenaimdahl/justincase/issues/493)) ([8c805d6](https://github.com/lenaimdahl/justincase/commit/8c805d661db4a4ade8ea025728c52150d5464c6c))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @[secure]/eslint-config from 1.4.3 to 1.4.4 ([#496](https://github.com/lenaimdahl/justincase/issues/496)) ([286d4b1](https://github.com/lenaimdahl/justincase/commit/286d4b161fba51705d9d737c90c68c5379b04c85))
+* **deps-dev:** bump @testing-library/user-event ([#494](https://github.com/lenaimdahl/justincase/issues/494)) ([9a95712](https://github.com/lenaimdahl/justincase/commit/9a957122c525cbfd31ed96fcdb9627eb54816c25))
+* **deps-dev:** bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#499](https://github.com/lenaimdahl/justincase/issues/499)) ([91b6aec](https://github.com/lenaimdahl/justincase/commit/91b6aec33b3b037e7ee690cf74c2a55637a62b1c))
+* **deps-dev:** bump globals from 17.14.0 to 17.15.0 ([#498](https://github.com/lenaimdahl/justincase/issues/498)) ([6f46122](https://github.com/lenaimdahl/justincase/commit/6f46122da06c8a12bc594814efe4f73ab45dbfbc))
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.1 ([#502](https://github.com/lenaimdahl/justincase/issues/502)) ([18624b4](https://github.com/lenaimdahl/justincase/commit/18624b4342dc9ff592fa099aa7a10f23e8319eb8))
+* **deps-dev:** bump prettier from 3.10.1 to 3.10.2 ([#500](https://github.com/lenaimdahl/justincase/issues/500)) ([7a00876](https://github.com/lenaimdahl/justincase/commit/7a0087665ebbf7f72f632c619c55d7917cc0e3c1))
+* **deps-dev:** bump vite from 8.4.0 to 8.4.1 ([#501](https://github.com/lenaimdahl/justincase/issues/501)) ([cd6b74a](https://github.com/lenaimdahl/justincase/commit/cd6b74a58bc764e96d190a9383ee1a4f6367932c))
+* Update lockfile ([753585c](https://github.com/lenaimdahl/justincase/commit/753585cbfb72fd57cee58e2f99c19d832b36173f))
+
 ## [1.2.28](https://github.com/lenaimdahl/justincase/compare/v1.2.27...v1.2.28) (2026-12-05)
 
 ### Bug Fixes
