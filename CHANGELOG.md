@@ -1,3 +1,25 @@
+## [1.2.30](https://github.com/lenaimdahl/justincase/compare/v1.2.29...v1.2.30) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** bump i18next from 27.2.11 to 27.2.12 ([#510](https://github.com/lenaimdahl/justincase/issues/510)) [ci skip] ([eed9d4d](https://github.com/lenaimdahl/justincase/commit/eed9d4d33d873e69e3d0ef373bedd32cd8eb6000))
+* **deps:** bump mongoose from 9.13.2 to 9.13.4 ([#507](https://github.com/lenaimdahl/justincase/issues/507)) [ci skip] ([c0bfd1d](https://github.com/lenaimdahl/justincase/commit/c0bfd1d9213edc52566700757ce2f10a2a1a3521))
+* **deps:** bump nginx from `4914b6d` to `16e1ee2` ([#504](https://github.com/lenaimdahl/justincase/issues/504)) [ci skip] ([787674a](https://github.com/lenaimdahl/justincase/commit/787674ac60b25a197a357df08187d344eba7e1e4))
+* **deps:** bump node from 26.15.0-alpine to 26.15.1-alpine ([#503](https://github.com/lenaimdahl/justincase/issues/503)) ([6d63b4d](https://github.com/lenaimdahl/justincase/commit/6d63b4d2d813191e4f7f4575189f7336f8931af8))
+* **deps:** bump semver from 6.3.1 to 6.3.2 ([#516](https://github.com/lenaimdahl/justincase/issues/516)) [ci skip] ([bb5e4d5](https://github.com/lenaimdahl/justincase/commit/bb5e4d5306a45fe97b4b103d3f080353a6399eea))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @[secure]/eslint-config from 1.4.4 to 1.4.5 ([#513](https://github.com/lenaimdahl/justincase/issues/513)) ([8296bd5](https://github.com/lenaimdahl/justincase/commit/8296bd5710af7affd6d5af1d278e6863c5ab383f))
+* **deps-dev:** bump @testing-library/user-event ([#506](https://github.com/lenaimdahl/justincase/issues/506)) ([6c6aeb1](https://github.com/lenaimdahl/justincase/commit/6c6aeb1c9d051fd6bbfe8e98a07eab393f808887))
+* **deps-dev:** bump @types/node from 26.6.11 to 26.6.12 ([#512](https://github.com/lenaimdahl/justincase/issues/512)) ([e258c8f](https://github.com/lenaimdahl/justincase/commit/e258c8f461175113b5859f3423c20cf4b3cb3eae))
+* **deps-dev:** bump jsdom from 31.0.1 to 31.3.0 ([#514](https://github.com/lenaimdahl/justincase/issues/514)) ([4f409da](https://github.com/lenaimdahl/justincase/commit/4f409dab957c08ff0b10fa0def46c78b132f52d4))
+* **deps-dev:** bump lefthook from 2.3.1 to 2.3.2 ([#509](https://github.com/lenaimdahl/justincase/issues/509)) ([f89dad4](https://github.com/lenaimdahl/justincase/commit/f89dad444cc99659d863d0cb808c2a50c5b5feb7))
+* **deps-dev:** bump prettier from 3.10.2 to 3.10.3 ([#515](https://github.com/lenaimdahl/justincase/issues/515)) ([abe9541](https://github.com/lenaimdahl/justincase/commit/abe954160d9de3a425cc5fda564da65d4687ef6b))
+* **deps-dev:** bump the oxlint group with 2 updates ([#505](https://github.com/lenaimdahl/justincase/issues/505)) ([6a28b67](https://github.com/lenaimdahl/justincase/commit/6a28b67043d487d70fa0485aa600883ad31c8163))
+* **deps-dev:** bump tsx from 4.23.15 to 4.23.16 ([#511](https://github.com/lenaimdahl/justincase/issues/511)) ([488a7fc](https://github.com/lenaimdahl/justincase/commit/488a7fc4f0a2129d16bb28f40857e1f4d039a1ac))
+* **deps-dev:** bump vite from 8.4.1 to 8.4.2 ([#508](https://github.com/lenaimdahl/justincase/issues/508)) ([d0dde3a](https://github.com/lenaimdahl/justincase/commit/d0dde3a48355850c850910e66f1c642619f0749d))
+
 ## [1.2.29](https://github.com/lenaimdahl/justincase/compare/v1.2.28...v1.2.29) (2026-12-12)
 
 ### Bug Fixes
