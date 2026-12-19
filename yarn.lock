@@ -4869,17 +4869,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-oxlint@npm:1.96.0":
-  version: 1.96.0
-  resolution: "eslint-plugin-oxlint@npm:1.96.0"
-  dependencies:
-    jsonc-parser: "npm:^3.3.1"
-  peerDependencies:
-    oxlint: ~1.96.0
-  checksum: 10c0/3d93ebb819561239a9deafa9e332308a05b379b58f26f98b8dfe7b9490dc465c8b5cd0da18c270a8228ed06a3c0fa09de648bf3b78bb29a7953b6848b082b4b0
-  languageName: node
-  linkType: hard
-
 "eslint-plugin-oxlint@npm:1.97.0":
   version: 1.97.0
   resolution: "eslint-plugin-oxlint@npm:1.97.0"
@@ -6459,7 +6448,7 @@ __metadata:
     passport-google-oauth20: "npm:2.0.0"
     passport-jwt: "npm:4.0.1"
     passport-local: "npm:1.0.0"
-    prettier: "npm:3.10.2"
+    prettier: "npm:3.10.3"
     reflect-metadata: "npm:0.2.2"
     rxjs: "npm:7.8.2"
     source-map-support: "npm:0.5.21"
@@ -6497,7 +6486,7 @@ __metadata:
     i18next: "npm:27.2.11"
     jsdom: "npm:31.0.1"
     oxlint: "npm:1.97.0"
-    prettier: "npm:3.10.2"
+    prettier: "npm:3.10.3"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
     react-i18next: "npm:18.0.3"
@@ -6514,7 +6503,7 @@ __metadata:
   dependencies:
     "@ffflorian/prettier-config": "npm:1.2.1"
     lefthook: "npm:2.3.2"
-    prettier: "npm:3.10.2"
+    prettier: "npm:3.10.3"
   languageName: unknown
   linkType: soft
 
@@ -7923,12 +7912,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.2":
-  version: 3.10.2
-  resolution: "prettier@npm:3.10.2"
+"prettier@npm:3.10.3":
+  version: 3.10.3
+  resolution: "prettier@npm:3.10.3"
   bin:
     prettier: bin/prettier.cjs
-  checksum: 10c0/827f6f739cf44e9fda5ac2da2cb7da16687c236d92faefa6a4b7d655a6785b5f9d73b319567c4ef8c4626778a8b6a773f2324731b8f1391db83fdb808034b1dc
+  checksum: 10c0/28437b5b3df06d93413e9e058a831896d1489eb685007ce88305a859127ec756ca59d7a50869b4165b01b7f0d18c334d24976848c2f1a63259b2b94db83fa471
   languageName: node
   linkType: hard
 
