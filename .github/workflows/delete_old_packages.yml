@@ -22,7 +22,7 @@ jobs:
         with:
           package-name: 'justincase-frontend'
           package-type: 'container'
-          min-versions-to-keep: 2
+          min-versions-to-keep: 5
 
   delete_old_backend_packages:
     name: Delete old backend package versions
@@ -34,4 +34,4 @@ jobs:
         with:
           package-name: 'justincase-backend'
           package-type: 'container'
-          min-versions-to-keep: 2
+          min-versions-to-keep: 5
