@@ -1,0 +1,56 @@
+name: Rebuild image
+
+permissions: {}
+
+on:
+  schedule:
+    - cron: '0 5 * * 4'
+      timezone: 'Europe/Berlin'
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    name: Rebuild image for latest release
+    permissions:
+      contents: read
+      packages: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ffflorian/actions/docker-image-rebuild@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          dockerfiles: |
+            frontend:frontend.Dockerfile
+            backend:backend.Dockerfile
+
+  deploy_frontend:
+    name: Deploy latest frontend image
+    needs: rebuild
+    permissions:
+      deployments: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        uses: ffflorian/actions/coolify-deploy@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          environment: frontend-production
+          domain: ${{ secrets.COOLIFY_DOMAIN }}
+          token: ${{ secrets.COOLIFY_TOKEN }}
+          uuid: ${{ secrets.COOLIFY_UUID_FRONTEND }}
+
+  deploy_backend:
+    name: Deploy latest backend image
+    needs: rebuild
+    permissions:
+      deployments: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy
+        uses: ffflorian/actions/coolify-deploy@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          environment: backend-production
+          domain: ${{ secrets.COOLIFY_DOMAIN }}
+          token: ${{ secrets.COOLIFY_TOKEN }}
+          uuid: ${{ secrets.COOLIFY_UUID_BACKEND }}
