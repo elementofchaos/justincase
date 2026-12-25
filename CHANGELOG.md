@@ -1,3 +1,13 @@
+## [1.2.31](https://github.com/elementofchaos/justincase/compare/v1.2.30...v1.2.31) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([#518](https://github.com/elementofchaos/justincase/issues/518)) ([daba2fc](https://github.com/elementofchaos/justincase/commit/daba2fcf2b0d1e180b47886fad7b83f7368cd841))
+
+### Continuous Integration
+
+* add weekly image rebuild ([#517](https://github.com/elementofchaos/justincase/issues/517)) ([7b52c59](https://github.com/elementofchaos/justincase/commit/7b52c59992d6cd341c14262b169e7e2648584444))
+
 ## [1.2.30](https://github.com/lenaimdahl/justincase/compare/v1.2.29...v1.2.30) (2026-12-19)
 
 ### Bug Fixes
