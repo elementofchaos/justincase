@@ -1,3 +1,9 @@
+## [1.2.34](https://github.com/elementofchaos/justincase/compare/v1.2.33...v1.2.34) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** bump mongoose from 9.13.4 to 9.13.6 ([#526](https://github.com/elementofchaos/justincase/issues/526)) ([1db4028](https://github.com/elementofchaos/justincase/commit/1db40289a0812176a3c6ece85a10775d9392eb85))
+
 ## [1.2.33](https://github.com/elementofchaos/justincase/compare/v1.2.32...v1.2.33) (2026-12-26)
 
 ### Bug Fixes
