@@ -146,8 +146,8 @@ jobs:
         uses: ffflorian/actions/docker-image-release@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          git_author: 'ffflorian'
-          git_email: 'git@ffflorian.de'
+          git_author: 'elementofchaos'
+          git_email: 'mail@elementofchaos.dev'
           dockerfiles: |
             frontend:frontend.Dockerfile
             backend:backend.Dockerfile
