@@ -1,3 +1,9 @@
+## [1.2.33](https://github.com/elementofchaos/justincase/compare/v1.2.32...v1.2.33) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** bump i18next from 27.2.12 to 27.2.16 ([#524](https://github.com/elementofchaos/justincase/issues/524)) [ci skip] ([7479301](https://github.com/elementofchaos/justincase/commit/7479301f6ede20eecfb819784585f011f5928d25))
+
 ## [1.2.32](https://github.com/elementofchaos/justincase/compare/v1.2.31...v1.2.32) (2026-12-26)
 
 ### Bug Fixes
