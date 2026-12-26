@@ -23,7 +23,7 @@
   },
   "description": "The backend for JustInCase",
   "devDependencies": {
-    "@ffflorian/eslint-config": "1.4.5",
+    "@ffflorian/eslint-config": "1.4.6",
     "@ffflorian/prettier-config": "1.2.1",
     "@nestjs/cli": "12.0.15",
     "@nestjs/schematics": "12.0.17",
