@@ -26,7 +26,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
       - name: Update yarn
-        uses: ffflorian/actions/yarn-update@83b8d7dce00aa38dea675be1e8174b5d46aae343
+        uses: ffflorian/actions/yarn-update@fd5ad476a1a1e64de1f8e64506dfce53652bc31c
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           git_authorship: 'Florian Imdahl <git@ffflorian.de>'
