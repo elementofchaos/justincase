@@ -1,3 +1,22 @@
+## [1.2.32](https://github.com/elementofchaos/justincase/compare/v1.2.31...v1.2.32) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group with 4 updates ([#520](https://github.com/elementofchaos/justincase/issues/520)) [ci skip] ([48a18da](https://github.com/elementofchaos/justincase/commit/48a18dae737353e87de7aa90847e9480893ae0a6))
+* **deps:** bump the react group with 2 updates ([#522](https://github.com/elementofchaos/justincase/issues/522)) [ci skip] ([50d7eb8](https://github.com/elementofchaos/justincase/commit/50d7eb8aff8cf3cd89215ebdf0d646cc003ae457))
+
+### Continuous Integration
+
+* **deps:** bump the [secure] group with 3 updates ([#519](https://github.com/elementofchaos/justincase/issues/519)) ([457adcc](https://github.com/elementofchaos/justincase/commit/457adccd9dd3a35ed42d5b7cd3f6b0b2044d406a))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @[secure]/eslint-config from 1.4.5 to 1.4.6 ([#523](https://github.com/elementofchaos/justincase/issues/523)) ([db634d9](https://github.com/elementofchaos/justincase/commit/db634d9a70f146265a94d6fa6ff908511d971ef6))
+* **deps-dev:** bump @types/react from 19.3.3 to 19.3.4 ([#525](https://github.com/elementofchaos/justincase/issues/525)) ([af8d434](https://github.com/elementofchaos/justincase/commit/af8d434d2b547e1a5fecf907893e18a8cd216d0a))
+* **deps-dev:** bump lefthook from 2.3.2 to 2.3.3 ([#528](https://github.com/elementofchaos/justincase/issues/528)) ([7407f70](https://github.com/elementofchaos/justincase/commit/7407f701cf1760f92fa6db444efa5a1dfea1c937))
+* **deps-dev:** bump the oxlint group with 2 updates ([#521](https://github.com/elementofchaos/justincase/issues/521)) ([ff36647](https://github.com/elementofchaos/justincase/commit/ff366478e37af11ea4e323fac7f699fde8996d83))
+* **deps-dev:** bump vite from 8.4.2 to 8.4.4 ([#527](https://github.com/elementofchaos/justincase/issues/527)) ([187be4e](https://github.com/elementofchaos/justincase/commit/187be4ed1e3494ef9c7dc29fe363f611ef66ebe8))
+
 ## [1.2.31](https://github.com/elementofchaos/justincase/compare/v1.2.30...v1.2.31) (2026-12-25)
 
 ### Bug Fixes
