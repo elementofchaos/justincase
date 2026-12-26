@@ -2,7 +2,7 @@
   "description": "A lightweight inventory tracker with expiry awareness",
   "devDependencies": {
     "@ffflorian/prettier-config": "1.2.1",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "prettier": "3.10.3"
   },
   "engines": {
