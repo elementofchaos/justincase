@@ -4880,17 +4880,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-oxlint@npm:1.97.0":
-  version: 1.97.0
-  resolution: "eslint-plugin-oxlint@npm:1.97.0"
-  dependencies:
-    jsonc-parser: "npm:^3.3.1"
-  peerDependencies:
-    oxlint: ~1.97.0
-  checksum: 10c0/d42683ae90609cba7f9c485bb6f0d27f0b76a508745be1064a96e901ea879fcb4468be6160026ae0945b32a03c2ed94f10647c05f3ee41d74d3c33edcda7e448
-  languageName: node
-  linkType: hard
-
 "eslint-plugin-oxlint@npm:1.98.0":
   version: 1.98.0
   resolution: "eslint-plugin-oxlint@npm:1.98.0"
@@ -5804,15 +5793,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:27.2.12":
-  version: 27.2.12
-  resolution: "i18next@npm:27.2.12"
+"i18next@npm:27.2.16":
+  version: 27.2.16
+  resolution: "i18next@npm:27.2.16"
   peerDependencies:
     typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/9464185678b0f7c31bd99f290d62fb273698f57e92518a58d76727455c97aa6e6f1f3df49a7dc1e13fcaa336348452be8dfdcec5d63163a21bd969849b6311bd
+  checksum: 10c0/7028b5cef87ddd8e6c28287706f375a2119d146c3e7a9ab645b0716b89dec29ca82febefdd74e1c163e79b0eec6f99a7e2a3f20b458e4ad3805446080d223c47
   languageName: node
   linkType: hard
 
@@ -6506,7 +6495,7 @@ __metadata:
     eslint-plugin-react: "npm:7.37.5"
     eslint-plugin-react-hooks: "npm:7.1.1"
     globals: "npm:17.15.0"
-    i18next: "npm:27.2.12"
+    i18next: "npm:27.2.16"
     jsdom: "npm:31.3.0"
     oxlint: "npm:1.98.0"
     prettier: "npm:3.10.3"
