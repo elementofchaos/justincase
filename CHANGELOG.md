@@ -1,3 +1,9 @@
+## [1.2.36](https://github.com/[secure]/justincase/compare/v1.2.35...v1.2.36) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** bump js-yaml from 4.3.2 to 4.3.3 ([#530](https://github.com/[secure]/justincase/issues/530)) ([18bd7f4](https://github.com/[secure]/justincase/commit/18bd7f4757af6807dcbb1ce86c49727e52c1acdf))
+
 ## [1.2.35](https://github.com/[secure]/justincase/compare/v1.2.34...v1.2.35) (2026-12-31)
 
 ### Bug Fixes
