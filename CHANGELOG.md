@@ -1,3 +1,13 @@
+## [1.2.35](https://github.com/[secure]/justincase/compare/v1.2.34...v1.2.35) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([#529](https://github.com/[secure]/justincase/issues/529)) ([39d3697](https://github.com/[secure]/justincase/commit/39d3697279a86500ed17967b69d560b1822400a5))
+
+### Miscellaneous Chores
+
+* New git author for releases ([8582f44](https://github.com/[secure]/justincase/commit/8582f44909f4cfe4369f559611a2856934752c47))
+
 ## [1.2.34](https://github.com/elementofchaos/justincase/compare/v1.2.33...v1.2.34) (2026-12-26)
 
 ### Bug Fixes
