@@ -1,3 +1,17 @@
+## [1.2.37](https://github.com/[secure]/justincase/compare/v1.2.36...v1.2.37) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** bump the nestjs group with 11 updates ([#531](https://github.com/[secure]/justincase/issues/531)) [ci skip] ([b5fd0db](https://github.com/[secure]/justincase/commit/b5fd0db82c7688719d90ee1a13e390026a0c04a2))
+
+### Miscellaneous Chores
+
+* **deps-dev:** bump @ffflorian/eslint-config from 1.4.6 to 1.4.7 ([#534](https://github.com/[secure]/justincase/issues/534)) ([f520207](https://github.com/[secure]/justincase/commit/f520207d53186a0e9836c2a3e4bda950665cdcfd))
+* **deps-dev:** bump @vitejs/plugin-react from 6.3.1 to 6.4.0 ([#537](https://github.com/[secure]/justincase/issues/537)) ([a0230ca](https://github.com/[secure]/justincase/commit/a0230cad8df95b999c419744b44242b5a8246504))
+* **deps-dev:** bump globals from 17.15.0 to 17.15.1 ([#538](https://github.com/[secure]/justincase/issues/538)) ([1eabf26](https://github.com/[secure]/justincase/commit/1eabf26b03f38e203349940b19f46c35aee77879))
+* **deps-dev:** bump the oxlint group with 2 updates ([#532](https://github.com/[secure]/justincase/issues/532)) ([a10aed7](https://github.com/[secure]/justincase/commit/a10aed75d80f677933a70d4464a57e9fbde21c7f))
+* **deps-dev:** bump vite from 8.4.4 to 8.4.6 ([#539](https://github.com/[secure]/justincase/issues/539)) ([2e1a979](https://github.com/[secure]/justincase/commit/2e1a979e37c5f9ffc8b08525c178716dc232187f))
+
 ## [1.2.36](https://github.com/[secure]/justincase/compare/v1.2.35...v1.2.36) (2026-12-31)
 
 ### Bug Fixes
