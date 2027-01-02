@@ -1,3 +1,11 @@
+## [1.2.38](https://github.com/[secure]/justincase/compare/v1.2.37...v1.2.38) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** bump i18next from 27.2.16 to 27.2.17 ([#536](https://github.com/[secure]/justincase/issues/536)) ([a481a18](https://github.com/[secure]/justincase/commit/a481a18053f8060cc14bad4b0d79a860a7750da3))
+* **deps:** bump mongoose from 9.13.6 to 9.13.7 ([#535](https://github.com/[secure]/justincase/issues/535)) [ci skip] ([cd10e6f](https://github.com/[secure]/justincase/commit/cd10e6f81687c3cecab9c6ec595b6afb44c1b915))
+* **deps:** bump react-i18next ([#533](https://github.com/[secure]/justincase/issues/533)) [ci skip] ([4dfe120](https://github.com/[secure]/justincase/commit/4dfe120a647b8e71a51ae4f9b6d877741da7ad09))
+
 ## [1.2.37](https://github.com/[secure]/justincase/compare/v1.2.36...v1.2.37) (2027-01-02)
 
 ### Bug Fixes
